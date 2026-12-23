@@ -1,0 +1,48 @@
+{
+  "id": "/projectsync/",
+  "name": "ProjectSync · Pilotage de programmes",
+  "short_name": "ProjectSync",
+  "description": "Pilotage de programmes et projets (précisions, décisions, actions, risques) synchronisé entre plusieurs utilisateurs via un dépôt Git.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "/projectsync/",
+  "scope": "/projectsync/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#f2f5fa",
+  "theme_color": "#102c52",
+  "categories": [
+    "productivity",
+    "business"
+  ],
+  "icons": [
+    {
+      "src": "/projectsync/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/projectsync/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/projectsync/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/projectsync/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

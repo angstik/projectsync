@@ -1,0 +1,81 @@
+{
+  "updated": "2026-12-21",
+  "policy": {
+    "allowed": ["MIT", "BSD-2-Clause", "BSD-3-Clause", "ISC", "Apache-2.0", "0BSD", "Zlib", "CC0-1.0", "Unlicense", "PSF-2.0", "Unicode-3.0"],
+    "forbidden": ["GPL", "AGPL", "LGPL", "MPL", "EPL", "EUPL", "CDDL", "CPL", "OSL", "SSPL", "CC-BY-SA", "BUSL", "Commons Clause"],
+    "rule": "Seules des licences open source permissives (sans clause de réciprocité) sont admises. Toute licence à réciprocité (copyleft fort ou faible) ou à usage restreint est refusée. Contrôle automatique : npm run check."
+  },
+  "project": {
+    "name": "ProjectSync",
+    "license": null,
+    "scope": "Tout le contenu publié (pwa/) : code JavaScript, feuilles de style, page, service worker, manifeste, icônes et catalogue d'avatars, écrits pour le projet, sans code tiers copié ni bibliothèque embarquée."
+  },
+  "components": [
+    {
+      "name": "Aucune bibliothèque tierce",
+      "use": "Application publiée (navigateur)",
+      "distributed": true,
+      "version": "—",
+      "license": "—",
+      "holder": "—",
+      "url": "",
+      "note": "Modules JavaScript natifs, aucune dépendance npm (package.json sans dependencies ni devDependencies), aucune police web ni ressource chargée depuis un CDN (politique de sécurité : script-src et style-src limités à l'origine de l'application)."
+    },
+    {
+      "name": "Caractères emoji (avatars)",
+      "use": "Application publiée : avatars du catalogue",
+      "distributed": false,
+      "version": "Unicode",
+      "license": "Unicode-3.0",
+      "holder": "Unicode, Inc.",
+      "url": "https://www.unicode.org/license.txt",
+      "note": "Seuls des points de code Unicode sont stockés ; le dessin est fourni par la police du système de l'appareil, aucun fichier d'image ni de police n'est distribué."
+    },
+    {
+      "name": "actions/checkout",
+      "use": "Publication (workflow GitHub Actions)",
+      "distributed": false,
+      "version": "v6",
+      "license": "MIT",
+      "holder": "GitHub, Inc. and contributors",
+      "url": "https://github.com/actions/checkout/blob/main/LICENSE",
+      "note": "Exécuté sur l'infrastructure de GitHub ; rien n'est intégré à l'application publiée."
+    },
+    {
+      "name": "actions/setup-node",
+      "use": "Publication (workflow GitHub Actions)",
+      "distributed": false,
+      "version": "v6",
+      "license": "MIT",
+      "holder": "GitHub, Inc. and contributors",
+      "url": "https://github.com/actions/setup-node/blob/main/LICENSE",
+      "note": "Exécuté sur l'infrastructure de GitHub ; rien n'est intégré à l'application publiée."
+    },
+    {
+      "name": "Node.js",
+      "use": "Développement : tests (node:test), contrôles et métadonnées de version",
+      "distributed": false,
+      "version": "≥ 20",
+      "license": "MIT",
+      "holder": "OpenJS Foundation and Node.js contributors",
+      "url": "https://github.com/nodejs/node/blob/main/LICENSE",
+      "note": "Outil de développement et d'intégration ; non distribué avec l'application."
+    },
+    {
+      "name": "Python (module http.server)",
+      "use": "Développement : serveur local facultatif (npm run serve)",
+      "distributed": false,
+      "version": "3",
+      "license": "PSF-2.0",
+      "holder": "Python Software Foundation",
+      "url": "https://docs.python.org/3/license.html",
+      "note": "Facultatif, poste du développeur uniquement."
+    }
+  ],
+  "services": [
+    { "name": "API GitHub", "use": "Synchronisation (programmes sur GitHub)", "terms": "https://docs.github.com/site-policy/github-terms/github-terms-of-service" },
+    { "name": "API GitLab (gitlab.com ou instance de l'organisation)", "use": "Synchronisation et connexion par compte (programmes sur GitLab)", "terms": "https://handbook.gitlab.com/handbook/legal/policies/website-terms-of-use/" },
+    { "name": "Microsoft Teams (liens de conversation)", "use": "Bouton « Discuter sur Teams »", "terms": "https://www.microsoft.com/servicesagreement" },
+    { "name": "GitHub Pages", "use": "Hébergement de l'application publiée", "terms": "https://docs.github.com/site-policy/github-terms/github-terms-of-service" }
+  ]
+}
